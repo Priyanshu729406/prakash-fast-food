@@ -120,21 +120,18 @@ ${order}
 
 window.open(whatsappLink, "_blank");
 }
+
+
 function payNow(){
 
-    if(cart.length==0){
+    if(cart.length == 0){
         alert("Please add items first.");
         return;
     }
 
-    let total = 0;
+    document.getElementById("qrPayment").hidden = false;
+}
 
-    cart.forEach(function(food){
-        total += food.subtotal;
-    });
-
-    let upiLink =
-    `upi://pay?pa=9634713276@fam&pn=Prakash Fast Food&am=${total}&cu=INR`;
-
-    window.location.assign(upiLink);
+function closeQr(){
+    document.getElementById("qrPayment").hidden = true;
 }
