@@ -335,7 +335,7 @@ Explore Menu
 
 <select id="paymentMethod">
     <option value="Cash on Delivery">💵 Cash on Delivery</option>
-    <option value="UPI Payment">💳 UPI Payment (9634713276)</option>
+    <option value="QR Code Payment">📷 Scan QR Code</option>
 </select>
 
 <br><br>
@@ -346,8 +346,15 @@ Explore Menu
 
 
 <button type="button" onclick="payNow()">
-💳 Pay Online
+📷 Pay Online
 </button>
+
+<div id="qrPayment" class="qr-payment" hidden>
+    <h3>Scan &amp; Pay</h3>
+    <p>Scan this Google Pay QR code to complete your payment.</p>
+    <img src="payment-qr-card.jpg" alt="Prakash Fast Food Google Pay QR Code">
+    <button type="button" onclick="closeQr()">Close</button>
+</div>
 
 <br><br>
 
